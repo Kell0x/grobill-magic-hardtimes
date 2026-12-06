@@ -1,6 +1,14 @@
 hash-format = "sha256"
 
 [[files]]
+file = ".env"
+hash = "74f14eb5a03c8cb71677e5759f690e5bd2657723368d8c649ec3aa7672a542b6"
+
+[[files]]
+file = "RoadWeaver.hex"
+hash = "5afe52bad2cff6366e32cbb6af49d854277d470124d354b2616a0c754c68d2b0"
+
+[[files]]
 file = "betterwaystonesmenu/favorites.json"
 hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
@@ -754,7 +762,7 @@ hash = "60dce74f12bb01810c83b2ee3a4dd8a5bc0215ac20aedbbdee154cca0fb797d0"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "310c92641f1968d9dd83543c11e5604e97998ec5b3d852d83e8138f810c94bf7"
+hash = "4a296a102adc5f1e9715c3da572e6c5763605431c92cd5991ffa46a597a1bb43"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -1058,7 +1066,7 @@ hash = "cbc1f19ad49273dde46d3f7c888005e780a2ccde34933a543454b773d34cec34"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "3dcc7296fd9e6c2815d3cfa54d7e9a9657c823f141dc88221193ddf733e7d17a"
+hash = "9fa36f4eadd7668141a1dc0798b66f46521b738d43a13d5acbfa8c55a065d4e9"
 
 [[files]]
 file = "config/openloader/advanced_options.json"
@@ -1797,6 +1805,10 @@ file = "easy_npc/cache/remote_skin/humanoid_slim/be2d7555-1c2e-3f08-a162-822c23a
 hash = "7360e4e3dfb0cf23a4bc986cc0e7cab8924e5674ace0f049345277928b075f24"
 
 [[files]]
+file = "hexdoc.toml"
+hash = "3c8c2412ed2b8f6907937ba4d6beaf7a7f3c03fbad9fe6ff6df82f4ed9517929"
+
+[[files]]
 file = "icon.png"
 hash = "a81f63b0a9831939d5f117848052adc793e398cb3ef66defc86de74174ba95f6"
 
@@ -1851,6 +1863,30 @@ hash = "9bfaa1176860893657c6150c4ecc1d3fc17d54b5480ae9604a6215ccd7a289a4"
 [[files]]
 file = "kubejs/assets/appendhextome/textures/mob_effect/appendicitis.png"
 hash = "4739ef378d1fbd9de0a1ce3fe7e999603cc995823a1b42876d2209bdbf97e989"
+
+[[files]]
+file = "kubejs/assets/hexcasting/blockstates/conjured_block.json"
+hash = "8ecabe005e1168c8f65e3c46b9dd6d9da8ed6f08f18b6da6b9e8f259ddefb46f"
+
+[[files]]
+file = "kubejs/assets/hexcasting/models/block/conjured_block.json"
+hash = "f3d0abc8d0433a47e832e8d3e482242acded1c483f7136d629f3e67a8e0c94d7"
+
+[[files]]
+file = "kubejs/assets/hexcasting/models/block/conjured_block.json.bak"
+hash = "039c1286d8c2e6c6a6a74f7dff7fa6cb24ccc4ce0a40d22b4e58fb12a73bf2e4"
+
+[[files]]
+file = "kubejs/assets/hexcasting/textures/block/conjured_block_0.png"
+hash = "f73c4f567903987106acd102f11b8e1dbf0af38583d889def40ccd51f5a0ff0e"
+
+[[files]]
+file = "kubejs/assets/hexcasting/textures/block/conjured_block_1.png"
+hash = "68c9b4f2132556791eb05199ffeedf071df12395a5214cfe2eaf8677feb62764"
+
+[[files]]
+file = "kubejs/assets/hexcasting/textures/block/conjured_block_2.png"
+hash = "586f172fe43b7991442ad907abe934753a196d6506beff6fa33080ddef99670d"
 
 [[files]]
 file = "kubejs/assets/kubejs/blockstates/resurrection_altar.json"
@@ -2395,6 +2431,10 @@ hash = "56b3de8aae74987475c5d4c4eea6abc84e48377d4e442bdf0e16945031ea4c19"
 [[files]]
 file = "mods/hexcasting-forge-1.20.1-0.11.3.jar"
 hash = "1a20d9b66357419910682299329ddbc945270e1a7d136da223b0eaad40ff91dc"
+
+[[files]]
+file = "mods/hexconjuredblock-1.0.0.jar"
+hash = "e61ffd65c527d2fff354daf7d33e0edf19b290ad00749b5ff6d984cab97bd65d"
 
 [[files]]
 file = "mods/hexerei-0.4.2.3.jar"
@@ -2997,6 +3037,10 @@ file = "servermods/hexcasting-forge-1.20.1-0.11.3.jar"
 hash = "1a20d9b66357419910682299329ddbc945270e1a7d136da223b0eaad40ff91dc"
 
 [[files]]
+file = "servermods/hexconjuredblock-1.0.0.jar"
+hash = "e61ffd65c527d2fff354daf7d33e0edf19b290ad00749b5ff6d984cab97bd65d"
+
+[[files]]
 file = "servermods/hexerei-0.4.2.3.jar"
 hash = "419db9f15af0ac694dc53a9cc99fa97c3a0ef787ae3d43d9aff87d2030e3f556"
 
@@ -3274,7 +3318,7 @@ hash = "94099d49a5cb3c6636dc9757bd061388674b0a6c8457ec7f36d6d9b52345338e"
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10 + EuphoriaPatches_1.11.2.txt"
-hash = "150c96f7dbd20b47e9a50007f80200f548ee307bfaa8aca2835e8d5ae4dacc2a"
+hash = "f1ad02c2ef8c15742b3b651686205df442ea8a10b21ea4c03e5d4fe0286ffc2a"
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10 + EuphoriaPatches_1.11.2/ComplementaryLicense.txt"

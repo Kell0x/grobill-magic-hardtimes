@@ -1,0 +1,626 @@
+additionalProperties = false
+description = "Pydantic model for `hexdoc.toml` / `properties.toml`."
+required = [ "modid", "resource_dirs" ]
+title = "Properties"
+type = "object"
+['$defs']
+['$defs'.AnimatedTexturesProps]
+additionalProperties = false
+title = "AnimatedTexturesProps"
+type = "object"
+['$defs'.AnimatedTexturesProps.patternProperties]
+['$defs'.AnimatedTexturesProps.patternProperties.'^\_']
+['$defs'.AnimatedTexturesProps.properties]
+['$defs'.AnimatedTexturesProps.properties.enabled]
+default = true
+title = "Enabled"
+type = "boolean"
+['$defs'.AnimatedTexturesProps.properties.format]
+'$ref' = "#/$defs/AnimationFormat"
+default = "gif"
+['$defs'.AnimatedTexturesProps.properties.max_frames]
+default = 300
+minimum = 0
+title = "Max Frames"
+type = "integer"
+['$defs'.AnimationFormat]
+enum = [ "apng", "gif" ]
+title = "AnimationFormat"
+type = "string"
+['$defs'.GlobResourceDir]
+[['$defs'.GlobResourceDir.anyOf]]
+additionalProperties = false
+required = [ "glob" ]
+title = "GlobResourceDir"
+type = "object"
+['$defs'.GlobResourceDir.anyOf.properties]
+['$defs'.GlobResourceDir.anyOf.properties.reexport]
+default = true
+title = "Reexport"
+type = "boolean"
+['$defs'.GlobResourceDir.anyOf.properties.required]
+default = true
+title = "Required"
+type = "boolean"
+['$defs'.GlobResourceDir.anyOf.properties.glob]
+format = "path"
+title = "Glob"
+[['$defs'.GlobResourceDir.anyOf.properties.glob.anyOf]]
+type = "string"
+[['$defs'.GlobResourceDir.anyOf.properties.glob.anyOf]]
+'$ref' = "#/$defs/IntrinsicRaw"
+['$defs'.GlobResourceDir.anyOf.properties.exclude]
+title = "Exclude"
+type = "array"
+['$defs'.GlobResourceDir.anyOf.properties.exclude.items]
+[['$defs'.GlobResourceDir.anyOf.properties.exclude.items.anyOf]]
+type = "string"
+[['$defs'.GlobResourceDir.anyOf.properties.exclude.items.anyOf]]
+'$ref' = "#/$defs/IntrinsicRaw"
+['$defs'.GlobResourceDir.anyOf.properties.external]
+default = false
+title = "External"
+type = "boolean"
+[['$defs'.GlobResourceDir.anyOf]]
+additionalProperties = false
+required = [ "glob" ]
+title = "GlobResourceDir"
+type = "object"
+['$defs'.GlobResourceDir.anyOf.properties]
+['$defs'.GlobResourceDir.anyOf.properties.reexport]
+default = true
+title = "Reexport"
+type = "boolean"
+['$defs'.GlobResourceDir.anyOf.properties.required]
+default = true
+title = "Required"
+type = "boolean"
+['$defs'.GlobResourceDir.anyOf.properties.glob]
+format = "path"
+title = "Glob"
+[['$defs'.GlobResourceDir.anyOf.properties.glob.anyOf]]
+type = "string"
+[['$defs'.GlobResourceDir.anyOf.properties.glob.anyOf]]
+'$ref' = "#/$defs/IntrinsicRaw"
+['$defs'.GlobResourceDir.anyOf.properties.exclude]
+title = "Exclude"
+type = "array"
+['$defs'.GlobResourceDir.anyOf.properties.exclude.items]
+[['$defs'.GlobResourceDir.anyOf.properties.exclude.items.anyOf]]
+type = "string"
+[['$defs'.GlobResourceDir.anyOf.properties.exclude.items.anyOf]]
+'$ref' = "#/$defs/IntrinsicRaw"
+['$defs'.GlobResourceDir.anyOf.properties.internal]
+default = true
+title = "Internal"
+type = "boolean"
+['$defs'.IntrinsicNone]
+required = [ "!None" ]
+title = "IntrinsicNone"
+type = "object"
+['$defs'.IntrinsicNone.properties]
+['$defs'.IntrinsicNone.properties.'!None']
+title = "!None"
+['$defs'.IntrinsicRaw]
+required = [ "!Raw" ]
+title = "IntrinsicRaw"
+type = "object"
+['$defs'.IntrinsicRaw.properties]
+['$defs'.IntrinsicRaw.properties.'!Raw']
+title = "!Raw"
+['$defs'.ItemOverride]
+additionalProperties = false
+required = [ "item" ]
+title = "ItemOverride"
+type = "object"
+['$defs'.ItemOverride.patternProperties]
+['$defs'.ItemOverride.patternProperties.'^\_']
+['$defs'.ItemOverride.properties]
+['$defs'.ItemOverride.properties.item]
+'$ref' = "#/$defs/ResourceLocation"
+['$defs'.LangProps]
+additionalProperties = false
+description = "Configuration for a specific book language."
+title = "LangProps"
+type = "object"
+['$defs'.LangProps.patternProperties]
+['$defs'.LangProps.patternProperties.'^\_']
+['$defs'.LangProps.properties]
+['$defs'.LangProps.properties.quiet]
+default = false
+title = "Quiet"
+type = "boolean"
+['$defs'.LangProps.properties.ignore_errors]
+default = false
+title = "Ignore Errors"
+type = "boolean"
+['$defs'.ModelOverride]
+additionalProperties = false
+required = [ "model" ]
+title = "ModelOverride"
+type = "object"
+['$defs'.ModelOverride.patternProperties]
+['$defs'.ModelOverride.patternProperties.'^\_']
+['$defs'.ModelOverride.properties]
+['$defs'.ModelOverride.properties.model]
+'$ref' = "#/$defs/ResourceLocation"
+['$defs'.PatchouliBooksResourceDir]
+[['$defs'.PatchouliBooksResourceDir.anyOf]]
+additionalProperties = false
+description = "For modpack books, eg. `.minecraft/patchouli_books`.\n\nUnlike other resource dirs, this points directly at `patchouli_books`, *not* at the\n`resources` directory. The namespace is always `patchouli`.\n\nhttps://vazkiimods.github.io/Patchouli/docs/patchouli-basics/getting-started#1-locate-patchouli_books"
+required = [ "patchouli_books" ]
+title = "PatchouliBooksResourceDir"
+type = "object"
+['$defs'.PatchouliBooksResourceDir.anyOf.properties]
+['$defs'.PatchouliBooksResourceDir.anyOf.properties.reexport]
+default = true
+title = "Reexport"
+type = "boolean"
+['$defs'.PatchouliBooksResourceDir.anyOf.properties.required]
+default = true
+title = "Required"
+type = "boolean"
+['$defs'.PatchouliBooksResourceDir.anyOf.properties.patchouli_books]
+format = "path"
+title = "Patchouli Books"
+[['$defs'.PatchouliBooksResourceDir.anyOf.properties.patchouli_books.anyOf]]
+type = "string"
+[['$defs'.PatchouliBooksResourceDir.anyOf.properties.patchouli_books.anyOf]]
+'$ref' = "#/$defs/IntrinsicRaw"
+['$defs'.PatchouliBooksResourceDir.anyOf.properties.external]
+default = false
+title = "External"
+type = "boolean"
+[['$defs'.PatchouliBooksResourceDir.anyOf]]
+additionalProperties = false
+description = "For modpack books, eg. `.minecraft/patchouli_books`.\n\nUnlike other resource dirs, this points directly at `patchouli_books`, *not* at the\n`resources` directory. The namespace is always `patchouli`.\n\nhttps://vazkiimods.github.io/Patchouli/docs/patchouli-basics/getting-started#1-locate-patchouli_books"
+required = [ "patchouli_books" ]
+title = "PatchouliBooksResourceDir"
+type = "object"
+['$defs'.PatchouliBooksResourceDir.anyOf.properties]
+['$defs'.PatchouliBooksResourceDir.anyOf.properties.reexport]
+default = true
+title = "Reexport"
+type = "boolean"
+['$defs'.PatchouliBooksResourceDir.anyOf.properties.required]
+default = true
+title = "Required"
+type = "boolean"
+['$defs'.PatchouliBooksResourceDir.anyOf.properties.patchouli_books]
+format = "path"
+title = "Patchouli Books"
+[['$defs'.PatchouliBooksResourceDir.anyOf.properties.patchouli_books.anyOf]]
+type = "string"
+[['$defs'.PatchouliBooksResourceDir.anyOf.properties.patchouli_books.anyOf]]
+'$ref' = "#/$defs/IntrinsicRaw"
+['$defs'.PatchouliBooksResourceDir.anyOf.properties.internal]
+default = true
+title = "Internal"
+type = "boolean"
+['$defs'.PathResourceDir]
+[['$defs'.PathResourceDir.anyOf]]
+format = "path"
+type = "string"
+[['$defs'.PathResourceDir.anyOf]]
+additionalProperties = false
+description = "Represents a path to a resources directory or a mod's `.jar` file."
+required = [ "path" ]
+title = "PathResourceDir"
+type = "object"
+['$defs'.PathResourceDir.anyOf.properties]
+['$defs'.PathResourceDir.anyOf.properties.reexport]
+default = true
+title = "Reexport"
+type = "boolean"
+['$defs'.PathResourceDir.anyOf.properties.required]
+default = true
+title = "Required"
+type = "boolean"
+['$defs'.PathResourceDir.anyOf.properties.path]
+format = "path"
+title = "Path"
+[['$defs'.PathResourceDir.anyOf.properties.path.anyOf]]
+type = "string"
+[['$defs'.PathResourceDir.anyOf.properties.path.anyOf]]
+'$ref' = "#/$defs/IntrinsicRaw"
+['$defs'.PathResourceDir.anyOf.properties.archive]
+title = "Archive"
+type = "boolean"
+['$defs'.PathResourceDir.anyOf.properties.external]
+default = false
+title = "External"
+type = "boolean"
+[['$defs'.PathResourceDir.anyOf]]
+additionalProperties = false
+description = "Represents a path to a resources directory or a mod's `.jar` file."
+required = [ "path" ]
+title = "PathResourceDir"
+type = "object"
+['$defs'.PathResourceDir.anyOf.properties]
+['$defs'.PathResourceDir.anyOf.properties.reexport]
+default = true
+title = "Reexport"
+type = "boolean"
+['$defs'.PathResourceDir.anyOf.properties.required]
+default = true
+title = "Required"
+type = "boolean"
+['$defs'.PathResourceDir.anyOf.properties.path]
+format = "path"
+title = "Path"
+[['$defs'.PathResourceDir.anyOf.properties.path.anyOf]]
+type = "string"
+[['$defs'.PathResourceDir.anyOf.properties.path.anyOf]]
+'$ref' = "#/$defs/IntrinsicRaw"
+['$defs'.PathResourceDir.anyOf.properties.archive]
+title = "Archive"
+type = "boolean"
+['$defs'.PathResourceDir.anyOf.properties.internal]
+default = true
+title = "Internal"
+type = "boolean"
+['$defs'.PluginResourceDir]
+[['$defs'.PluginResourceDir.anyOf]]
+additionalProperties = false
+required = [ "modid" ]
+title = "PluginResourceDir"
+type = "object"
+['$defs'.PluginResourceDir.anyOf.properties]
+['$defs'.PluginResourceDir.anyOf.properties.reexport]
+default = false
+title = "Reexport"
+type = "boolean"
+['$defs'.PluginResourceDir.anyOf.properties.modid]
+title = "Modid"
+[['$defs'.PluginResourceDir.anyOf.properties.modid.anyOf]]
+type = "string"
+[['$defs'.PluginResourceDir.anyOf.properties.modid.anyOf]]
+'$ref' = "#/$defs/IntrinsicRaw"
+['$defs'.PluginResourceDir.anyOf.properties.external]
+default = true
+title = "External"
+type = "boolean"
+[['$defs'.PluginResourceDir.anyOf]]
+additionalProperties = false
+required = [ "modid" ]
+title = "PluginResourceDir"
+type = "object"
+['$defs'.PluginResourceDir.anyOf.properties]
+['$defs'.PluginResourceDir.anyOf.properties.reexport]
+default = false
+title = "Reexport"
+type = "boolean"
+['$defs'.PluginResourceDir.anyOf.properties.modid]
+title = "Modid"
+[['$defs'.PluginResourceDir.anyOf.properties.modid.anyOf]]
+type = "string"
+[['$defs'.PluginResourceDir.anyOf.properties.modid.anyOf]]
+'$ref' = "#/$defs/IntrinsicRaw"
+['$defs'.PluginResourceDir.anyOf.properties.internal]
+default = true
+title = "Internal"
+type = "boolean"
+['$defs'.ResourceLocation]
+description = "Represents a Minecraft resource location / namespaced ID."
+pattern = "^(?:(?<namespace>[0-9a-z_\\-.]+):)?(?<path>[0-9a-z_\\-./*]+)$"
+title = "ResourceLocation"
+type = "string"
+['$defs'.TemplateProps]
+additionalProperties = false
+required = [ "include", "args" ]
+title = "TemplateProps"
+type = "object"
+['$defs'.TemplateProps.patternProperties]
+['$defs'.TemplateProps.patternProperties.'^\_']
+['$defs'.TemplateProps.properties]
+['$defs'.TemplateProps.properties.static_dir]
+title = "Static Dir"
+[['$defs'.TemplateProps.properties.static_dir.anyOf]]
+format = "path"
+[['$defs'.TemplateProps.properties.static_dir.anyOf.anyOf]]
+type = "string"
+[['$defs'.TemplateProps.properties.static_dir.anyOf.anyOf]]
+'$ref' = "#/$defs/IntrinsicRaw"
+[['$defs'.TemplateProps.properties.static_dir.anyOf]]
+type = "null"
+[['$defs'.TemplateProps.properties.static_dir.anyOf]]
+'$ref' = "#/$defs/IntrinsicNone"
+['$defs'.TemplateProps.properties.icon]
+title = "Icon"
+[['$defs'.TemplateProps.properties.icon.anyOf]]
+format = "path"
+[['$defs'.TemplateProps.properties.icon.anyOf.anyOf]]
+type = "string"
+[['$defs'.TemplateProps.properties.icon.anyOf.anyOf]]
+'$ref' = "#/$defs/IntrinsicRaw"
+[['$defs'.TemplateProps.properties.icon.anyOf]]
+type = "null"
+[['$defs'.TemplateProps.properties.icon.anyOf]]
+'$ref' = "#/$defs/IntrinsicNone"
+['$defs'.TemplateProps.properties.include]
+title = "Include"
+[['$defs'.TemplateProps.properties.include.anyOf]]
+type = "array"
+uniqueItems = true
+['$defs'.TemplateProps.properties.include.anyOf.items]
+[['$defs'.TemplateProps.properties.include.anyOf.items.anyOf]]
+type = "string"
+[['$defs'.TemplateProps.properties.include.anyOf.items.anyOf]]
+'$ref' = "#/$defs/IntrinsicRaw"
+[['$defs'.TemplateProps.properties.include.anyOf]]
+type = "array"
+['$defs'.TemplateProps.properties.include.anyOf.items]
+[['$defs'.TemplateProps.properties.include.anyOf.items.anyOf]]
+type = "string"
+[['$defs'.TemplateProps.properties.include.anyOf.items.anyOf]]
+'$ref' = "#/$defs/IntrinsicRaw"
+['$defs'.TemplateProps.properties.render_from]
+title = "Render From"
+[['$defs'.TemplateProps.properties.render_from.anyOf]]
+type = "array"
+uniqueItems = true
+['$defs'.TemplateProps.properties.render_from.anyOf.items]
+[['$defs'.TemplateProps.properties.render_from.anyOf.items.anyOf]]
+type = "string"
+[['$defs'.TemplateProps.properties.render_from.anyOf.items.anyOf]]
+'$ref' = "#/$defs/IntrinsicRaw"
+[['$defs'.TemplateProps.properties.render_from.anyOf]]
+type = "array"
+['$defs'.TemplateProps.properties.render_from.anyOf.items]
+[['$defs'.TemplateProps.properties.render_from.anyOf.items.anyOf]]
+type = "string"
+[['$defs'.TemplateProps.properties.render_from.anyOf.items.anyOf]]
+'$ref' = "#/$defs/IntrinsicRaw"
+['$defs'.TemplateProps.properties.render]
+title = "Render"
+type = "object"
+['$defs'.TemplateProps.properties.render.additionalProperties]
+[['$defs'.TemplateProps.properties.render.additionalProperties.anyOf]]
+type = "string"
+[['$defs'.TemplateProps.properties.render.additionalProperties.anyOf]]
+'$ref' = "#/$defs/IntrinsicRaw"
+['$defs'.TemplateProps.properties.extend_render]
+title = "Extend Render"
+type = "object"
+['$defs'.TemplateProps.properties.extend_render.additionalProperties]
+[['$defs'.TemplateProps.properties.extend_render.additionalProperties.anyOf]]
+type = "string"
+[['$defs'.TemplateProps.properties.extend_render.additionalProperties.anyOf]]
+'$ref' = "#/$defs/IntrinsicRaw"
+['$defs'.TemplateProps.properties.redirect]
+default = [ "index.html", "redirect.html.jinja" ]
+title = "Redirect"
+[['$defs'.TemplateProps.properties.redirect.anyOf]]
+maxItems = 2
+minItems = 2
+type = "array"
+[['$defs'.TemplateProps.properties.redirect.anyOf.prefixItems]]
+format = "path"
+[['$defs'.TemplateProps.properties.redirect.anyOf.prefixItems.anyOf]]
+type = "string"
+[['$defs'.TemplateProps.properties.redirect.anyOf.prefixItems.anyOf]]
+'$ref' = "#/$defs/IntrinsicRaw"
+[['$defs'.TemplateProps.properties.redirect.anyOf.prefixItems]]
+[['$defs'.TemplateProps.properties.redirect.anyOf.prefixItems.anyOf]]
+type = "string"
+[['$defs'.TemplateProps.properties.redirect.anyOf.prefixItems.anyOf]]
+'$ref' = "#/$defs/IntrinsicRaw"
+[['$defs'.TemplateProps.properties.redirect.anyOf]]
+type = "null"
+[['$defs'.TemplateProps.properties.redirect.anyOf]]
+'$ref' = "#/$defs/IntrinsicNone"
+['$defs'.TemplateProps.properties.args]
+additionalProperties = true
+title = "Args"
+type = "object"
+['$defs'.TextureOverride]
+additionalProperties = false
+required = [ "texture" ]
+title = "TextureOverride"
+type = "object"
+['$defs'.TextureOverride.patternProperties]
+['$defs'.TextureOverride.patternProperties.'^\_']
+['$defs'.TextureOverride.properties]
+['$defs'.TextureOverride.properties.texture]
+'$ref' = "#/$defs/ResourceLocation"
+['$defs'.TextureOverrides]
+additionalProperties = false
+title = "TextureOverrides"
+type = "object"
+['$defs'.TextureOverrides.patternProperties]
+['$defs'.TextureOverrides.patternProperties.'^\_']
+['$defs'.TextureOverrides.properties]
+['$defs'.TextureOverrides.properties.models]
+title = "Models"
+type = "object"
+['$defs'.TextureOverrides.properties.models.additionalProperties]
+[['$defs'.TextureOverrides.properties.models.additionalProperties.anyOf]]
+'$ref' = "#/$defs/URLOverride"
+[['$defs'.TextureOverrides.properties.models.additionalProperties.anyOf]]
+'$ref' = "#/$defs/TextureOverride"
+[['$defs'.TextureOverrides.properties.models.additionalProperties.anyOf]]
+'$ref' = "#/$defs/ItemOverride"
+[['$defs'.TextureOverrides.properties.models.additionalProperties.anyOf]]
+'$ref' = "#/$defs/ModelOverride"
+['$defs'.TextureOverrides.properties.models.propertyNames]
+'$ref' = "#/$defs/ResourceLocation"
+['$defs'.TexturesProps]
+additionalProperties = false
+title = "TexturesProps"
+type = "object"
+['$defs'.TexturesProps.patternProperties]
+['$defs'.TexturesProps.patternProperties.'^\_']
+['$defs'.TexturesProps.properties]
+['$defs'.TexturesProps.properties.enabled]
+default = true
+title = "Enabled"
+type = "boolean"
+['$defs'.TexturesProps.properties.strict]
+default = true
+title = "Strict"
+type = "boolean"
+['$defs'.TexturesProps.properties.large_items]
+default = true
+title = "Large Items"
+type = "boolean"
+['$defs'.TexturesProps.properties.missing]
+title = "Missing"
+[['$defs'.TexturesProps.properties.missing.anyOf]]
+type = "array"
+uniqueItems = true
+['$defs'.TexturesProps.properties.missing.anyOf.items]
+'$ref' = "#/$defs/ResourceLocation"
+[['$defs'.TexturesProps.properties.missing.anyOf]]
+const = "*"
+type = "string"
+['$defs'.TexturesProps.properties.animated]
+'$ref' = "#/$defs/AnimatedTexturesProps"
+['$defs'.TexturesProps.properties.overrides]
+'$ref' = "#/$defs/TextureOverrides"
+['$defs'.TexturesProps.properties.override]
+deprecated = true
+title = "Override"
+type = "object"
+['$defs'.TexturesProps.properties.override.additionalProperties]
+[['$defs'.TexturesProps.properties.override.additionalProperties.anyOf]]
+'$ref' = "#/$defs/URLOverride"
+[['$defs'.TexturesProps.properties.override.additionalProperties.anyOf]]
+'$ref' = "#/$defs/TextureOverride"
+['$defs'.TexturesProps.properties.override.propertyNames]
+'$ref' = "#/$defs/ResourceLocation"
+['$defs'.URLOverride]
+additionalProperties = false
+required = [ "url" ]
+title = "URLOverride"
+type = "object"
+['$defs'.URLOverride.patternProperties]
+['$defs'.URLOverride.patternProperties.'^\_']
+['$defs'.URLOverride.properties]
+['$defs'.URLOverride.properties.url]
+format = "uri"
+maxLength = 2083
+minLength = 1
+title = "Url"
+type = "string"
+['$defs'.URLOverride.properties.pixelated]
+default = true
+title = "Pixelated"
+type = "boolean"
+[patternProperties]
+[patternProperties.'^\_']
+[properties]
+[properties.modid]
+title = "Modid"
+[[properties.modid.anyOf]]
+type = "string"
+[[properties.modid.anyOf]]
+'$ref' = "#/$defs/IntrinsicRaw"
+[properties.book_type]
+default = "patchouli"
+title = "Book Type"
+[[properties.book_type.anyOf]]
+type = "string"
+[[properties.book_type.anyOf]]
+'$ref' = "#/$defs/IntrinsicRaw"
+[properties.book]
+[[properties.book.anyOf]]
+'$ref' = "#/$defs/ResourceLocation"
+[[properties.book.anyOf]]
+type = "null"
+[[properties.book.anyOf]]
+'$ref' = "#/$defs/IntrinsicNone"
+[properties.extra_books]
+title = "Extra Books"
+type = "array"
+[properties.extra_books.items]
+'$ref' = "#/$defs/ResourceLocation"
+[properties.default_lang]
+default = "en_us"
+title = "Default Lang"
+[[properties.default_lang.anyOf]]
+type = "string"
+[[properties.default_lang.anyOf]]
+'$ref' = "#/$defs/IntrinsicRaw"
+[properties.default_branch]
+default = "main"
+title = "Default Branch"
+[[properties.default_branch.anyOf]]
+type = "string"
+[[properties.default_branch.anyOf]]
+'$ref' = "#/$defs/IntrinsicRaw"
+[properties.is_0_black]
+default = false
+title = "Is 0 Black"
+type = "boolean"
+[properties.resource_dirs]
+title = "Resource Dirs"
+type = "array"
+[properties.resource_dirs.items]
+[[properties.resource_dirs.items.anyOf]]
+'$ref' = "#/$defs/PathResourceDir"
+[[properties.resource_dirs.items.anyOf]]
+'$ref' = "#/$defs/PatchouliBooksResourceDir"
+[[properties.resource_dirs.items.anyOf]]
+'$ref' = "#/$defs/PluginResourceDir"
+[[properties.resource_dirs.items.anyOf]]
+'$ref' = "#/$defs/GlobResourceDir"
+[properties.export_dir]
+title = "Export Dir"
+[[properties.export_dir.anyOf]]
+format = "path"
+[[properties.export_dir.anyOf.anyOf]]
+type = "string"
+[[properties.export_dir.anyOf.anyOf]]
+'$ref' = "#/$defs/IntrinsicRaw"
+[[properties.export_dir.anyOf]]
+type = "null"
+[[properties.export_dir.anyOf]]
+'$ref' = "#/$defs/IntrinsicNone"
+[properties.entry_id_blacklist]
+title = "Entry Id Blacklist"
+type = "array"
+uniqueItems = true
+[properties.entry_id_blacklist.items]
+'$ref' = "#/$defs/ResourceLocation"
+[properties.macros]
+title = "Macros"
+type = "object"
+[properties.macros.additionalProperties]
+[[properties.macros.additionalProperties.anyOf]]
+type = "string"
+[[properties.macros.additionalProperties.anyOf]]
+'$ref' = "#/$defs/IntrinsicRaw"
+[properties.link_overrides]
+title = "Link Overrides"
+type = "object"
+[properties.link_overrides.additionalProperties]
+[[properties.link_overrides.additionalProperties.anyOf]]
+type = "string"
+[[properties.link_overrides.additionalProperties.anyOf]]
+'$ref' = "#/$defs/IntrinsicRaw"
+[properties.textures]
+'$ref' = "#/$defs/TexturesProps"
+[properties.flags]
+title = "Flags"
+type = "object"
+[properties.flags.additionalProperties]
+type = "boolean"
+[properties.template]
+[[properties.template.anyOf]]
+'$ref' = "#/$defs/TemplateProps"
+[[properties.template.anyOf]]
+type = "null"
+[[properties.template.anyOf]]
+'$ref' = "#/$defs/IntrinsicNone"
+[properties.lang]
+title = "Lang"
+type = "object"
+[properties.lang.additionalProperties]
+'$ref' = "#/$defs/LangProps"
+[properties.extra]
+additionalProperties = true
+title = "Extra"
+type = "object"
+[properties.'$schema']
+type = "string"
+format = "uri"
