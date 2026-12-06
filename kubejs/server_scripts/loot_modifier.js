@@ -19,5 +19,19 @@ LootJS.modifiers((event) => {
 });
 
 ServerEvents.tags('item', event => {
-  event.remove('irons_spellbooks:lootable_focus', 'kubejs:pov_interplanaire')
-})
+    const lootTag = 'irons_spellbooks:lootable_focus';
+    const excludedItem = 'kubejs:pov_interplanaire';
+
+    // Récupère les objets du tag, y compris les tags imbriqués
+    const items = event.get(lootTag).getObjectIds();
+
+    // Vide le tag de loot
+    event.removeAll(lootTag);
+
+    // Reconstitue le tag sans notre objet
+    items.forEach(id => {
+        if (String(id) !== excludedItem) {
+            event.add(lootTag, id);
+        }
+    });
+});

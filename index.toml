@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = ".env"
-hash = "74f14eb5a03c8cb71677e5759f690e5bd2657723368d8c649ec3aa7672a542b6"
-
-[[files]]
 file = "RoadWeaver.hex"
 hash = "5afe52bad2cff6366e32cbb6af49d854277d470124d354b2616a0c754c68d2b0"
 
@@ -753,16 +749,12 @@ file = "config/epicdeathscreen/phrases/ru_ru.txt"
 hash = "3a8589564b872097e7954e58dfa1c5e52720791881b10fc7b2f2946dc7fdb895"
 
 [[files]]
-file = "config/euphoria_patcher/.data.json"
-hash = "fee6975d0fcebc200dfd71ba44305ec2446ea69c7d8226bdedf6f1a965dc1e77"
-
-[[files]]
 file = "config/euphoria_patcher/settings.toml"
 hash = "60dce74f12bb01810c83b2ee3a4dd8a5bc0215ac20aedbbdee154cca0fb797d0"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "4a296a102adc5f1e9715c3da572e6c5763605431c92cd5991ffa46a597a1bb43"
+hash = "66316bbc7d649008ac5aba86f678ef1531405424f9f0d82949240384fc91440c"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -1066,7 +1058,7 @@ hash = "cbc1f19ad49273dde46d3f7c888005e780a2ccde34933a543454b773d34cec34"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "9fa36f4eadd7668141a1dc0798b66f46521b738d43a13d5acbfa8c55a065d4e9"
+hash = "276d97aeff95fab9a838201a20f3ce019b17ccac2c49826fa50b20475689b64d"
 
 [[files]]
 file = "config/openloader/advanced_options.json"
@@ -1602,7 +1594,7 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties"
-hash = "7a30f916553546f5866ec21a605f05c2b5c72eef27d4efa540c0a1164960ae3c"
+hash = "82bdb3457b19d8d5509551e7c0b4621713fda3913ad035d847b0c8f8bfd03ec6"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
@@ -2050,7 +2042,7 @@ hash = "859b6113943be5159f47d22dacc6278c02a11f3383a60c342f8b481eca99acf6"
 
 [[files]]
 file = "kubejs/server_scripts/loot_modifier.js"
-hash = "31b6198129aab3937e023b2742bce907b2181f05d605ff19f4b7d739d7589b07"
+hash = "fc50c74404e8660cf953ab6ffe95639d7fdcbcf59d4dd81df132e6b93f3ab58a"
 
 [[files]]
 file = "kubejs/server_scripts/soul_registry.js"
@@ -3314,11 +3306,11 @@ hash = "bd05da3d9df29b914165583f1c6dfd918a138996447ff32c0418329824027a8f"
 
 [[files]]
 file = "servers.dat"
-hash = "94099d49a5cb3c6636dc9757bd061388674b0a6c8457ec7f36d6d9b52345338e"
+hash = "6cf01b1955a34d4516af0b2c6b95ad8c43a3c21d3c26c352d6eeb94ece99ff5e"
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10 + EuphoriaPatches_1.11.2.txt"
-hash = "f1ad02c2ef8c15742b3b651686205df442ea8a10b21ea4c03e5d4fe0286ffc2a"
+hash = "b7fd3568ca567338456d5e3d60572c72913510cec355e2050318f8d0aba63dd1"
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10 + EuphoriaPatches_1.11.2/ComplementaryLicense.txt"
@@ -3343,10 +3335,6 @@ hash = "ac9ff066859231e6d410d2da8508b9a96f1d612959461874023e0079ca4069db"
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10 + EuphoriaPatches_1.11.2/addedMods.md"
 hash = "4d2ffa9984ab269a121cc4474dc01b82c1927d88699978be663c21ffdabda4b1"
-
-[[files]]
-file = "shaderpacks/ComplementaryReimagined_r5.10 + EuphoriaPatches_1.11.2/shaders/__pycache__/settingsRanges.cpython-311.pyc"
-hash = "3ddb5b1cc8b75e44bee617e5e1916fd64aefab240d4676dcd14380fe70457757"
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10 + EuphoriaPatches_1.11.2/shaders/block.properties"
