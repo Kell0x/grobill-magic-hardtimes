@@ -757,98 +757,6 @@ file = "config/fabric/indigo-renderer.properties"
 hash = "97905a373675581ee62fec4366973002350fa24152ca93b36d6146b1aa55319f"
 
 [[files]]
-file = "config/fancymenu/assets/back.png"
-hash = "855bbfc221b4a442fe01417e8a3c55c73703bc5490e8ca2a42e8c347ef12fc7b"
-
-[[files]]
-file = "config/fancymenu/assets/coett.wav"
-hash = "88612cf21000c1fc93769fadcfe9460dc8db9f3eba56411b1298b07788e7bc0e"
-
-[[files]]
-file = "config/fancymenu/assets/expulsion.png"
-hash = "a8913f79af3b5062ffc845c69e7ea2e6f67fb2e2b749dec77ab700498e5e7097"
-
-[[files]]
-file = "config/fancymenu/assets/reprimandes.png"
-hash = "541fddf519aed5c88e76e08a9de02014b7541970fcce97b79f8733882afe1b94"
-
-[[files]]
-file = "config/fancymenu/assets/sieste.png"
-hash = "a1748b5c083547b96ae2bbc2b203bc10f38a8a7caff35071602fe393afb69c58"
-
-[[files]]
-file = "config/fancymenu/audio_element_controller_metas.json"
-hash = "d3da64636ad5d485526adfecc82d06eb0e257c11b46662f6a0de6ad6cc554084"
-
-[[files]]
-file = "config/fancymenu/custom_gui_screens.txt"
-hash = "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
-
-[[files]]
-file = "config/fancymenu/customizablemenus.txt"
-hash = "24275236156ca83c127586cb3b96fbaeaa8b5aeaf7c47f649e2505e7833d5cd5"
-
-[[files]]
-file = "config/fancymenu/customization/drippy_loading_overlay_layout.txt"
-hash = "b185660d4ddca95f76d344bad1ac4b6a880c31ae52c8dc46f4b8737050d00eb6"
-
-[[files]]
-file = "config/fancymenu/customization/gmh_fancy_menu.txt"
-hash = "fb696a28f7ec937cccdef6fda695782054f3dbde4444304111ee76a7512d717c"
-
-[[files]]
-file = "config/fancymenu/customization/universal_layout.txt"
-hash = "8f70d36c117f9fe5c590198c2f862457c8b3a0285baf54bc9afdbd46a47c572a"
-
-[[files]]
-file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
-hash = "051d700ea7ff1bd626063d60f9a9cd65a0af1fed5903706d1e70fce20bcb2495"
-
-[[files]]
-file = "config/fancymenu/legacy_checklist.txt"
-hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
-
-[[files]]
-file = "config/fancymenu/ui_themes/cherry_blossom.json"
-hash = "993c16664fe2d1b9e8ad107bf1c19c1dbb244729c403ed058ca2e54616dc5452"
-
-[[files]]
-file = "config/fancymenu/ui_themes/cozy_campfire.json"
-hash = "1e7505231b9d99e6315845043ce810dfc7004ce1d8f5a4ceddb4ecb96c03ac50"
-
-[[files]]
-file = "config/fancymenu/ui_themes/dark.json"
-hash = "01e2a3b5d250c0259a7f97f0d353785bfeab6d7ee2e147c16bb910f1d23e9498"
-
-[[files]]
-file = "config/fancymenu/ui_themes/dark_high_contrast.json"
-hash = "54316a2b309ddb472b9133f8ccb8694dce9b57be6ebcfb3c2e9d1bbfdade3f26"
-
-[[files]]
-file = "config/fancymenu/ui_themes/light.json"
-hash = "a05e95f7b62f338049fe0045d9a6a50060d3aba52d5ab83ac1ed6ff55cac1153"
-
-[[files]]
-file = "config/fancymenu/ui_themes/light_high_contrast.json"
-hash = "7c96ba2f2cb4d59d20eaf88960de7a9308ce8a3460c4e1757e07c42e174ea65a"
-
-[[files]]
-file = "config/fancymenu/ui_themes/pumpkin_soup.json"
-hash = "7c6a5d5b19e53ca2f88371c2e867f51339b045697aab29864df5877a6bba9311"
-
-[[files]]
-file = "config/fancymenu/ui_themes/purple_void.json"
-hash = "fa63577441fd576ebac90ecf06b7ded376cbf80ca5103d398bc9a73a25c6c2c0"
-
-[[files]]
-file = "config/fancymenu/ui_themes/spooky_season.json"
-hash = "cfa46554bbb027efe3c2184a073ee652000acac2500cd5136764f901355ec0cd"
-
-[[files]]
-file = "config/fancymenu/user_variables.db"
-hash = "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
-
-[[files]]
 file = "config/farmersdelight-client.toml"
 hash = "e4a752b4f86b93e50eeeaf91e045a67be910b0a70c0b582927099bb93c0b3132"
 
@@ -1953,50 +1861,6 @@ file = "easy_npc/cache/remote_skin/humanoid_slim/be2d7555-1c2e-3f08-a162-822c23a
 hash = "7360e4e3dfb0cf23a4bc986cc0e7cab8924e5674ace0f049345277928b075f24"
 
 [[files]]
-file = "fancymenu_data/browser_audio_settings.json"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-
-[[files]]
-file = "fancymenu_data/browser_video_settings.json"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-
-[[files]]
-file = "fancymenu_data/buddy/buddy_leveling_MjY3YjVkNWQtYTY3ZS00ZjY5LTlmZWYtNDYyOWFkYmUxN2Q1LTE3ODg4NTg4NDQ2NjI.json"
-hash = "62024457365dca072e82499d901a59d7802418a7abc8f143855a9834fad965f8"
-
-[[files]]
-file = "fancymenu_data/buddy/buddy_leveling_MmY3MTdjYjgtYzU3NC00NDVkLTgyNDEtNjhiZWY2NDkzZjZlLTE3ODg4NjIyOTY2NjM.json"
-hash = "c79892b2e4d4e3d88bf708dd43000ede9759728a1f612d58acc26b7d984f8b50"
-
-[[files]]
-file = "fancymenu_data/buddy/buddy_leveling_NjJkNjhjYTEtZmI0My00ODlmLWEyZDMtNmQ2ZjZlNWM2MjMwLTE3ODg4NjMwNTYxOTg.json"
-hash = "c79892b2e4d4e3d88bf708dd43000ede9759728a1f612d58acc26b7d984f8b50"
-
-[[files]]
-file = "fancymenu_data/buddy/buddy_leveling_ZWYzNGEyZjctZWZkNy00MzE5LWEzNjktYjBlMzk1MWQ2NzQ5LTE3ODg4NjAxNTI2NjY.json"
-hash = "c79892b2e4d4e3d88bf708dd43000ede9759728a1f612d58acc26b7d984f8b50"
-
-[[files]]
-file = "fancymenu_data/buddy/buddy_save_MjY3YjVkNWQtYTY3ZS00ZjY5LTlmZWYtNDYyOWFkYmUxN2Q1LTE3ODg4NTg4NDQ2NjI.json"
-hash = "1f83856b20d52e619ea648356d94dc97bf67d41315a6ea1226095a35e9248b81"
-
-[[files]]
-file = "fancymenu_data/buddy/buddy_save_MmY3MTdjYjgtYzU3NC00NDVkLTgyNDEtNjhiZWY2NDkzZjZlLTE3ODg4NjIyOTY2NjM.json"
-hash = "b5ae91d1dcadb316054114c8d857619f32ae3d0f26418a9e753c3c99ce6535c0"
-
-[[files]]
-file = "fancymenu_data/buddy/buddy_save_NjJkNjhjYTEtZmI0My00ODlmLWEyZDMtNmQ2ZjZlNWM2MjMwLTE3ODg4NjMwNTYxOTg.json"
-hash = "b5ae91d1dcadb316054114c8d857619f32ae3d0f26418a9e753c3c99ce6535c0"
-
-[[files]]
-file = "fancymenu_data/buddy/buddy_save_ZWYzNGEyZjctZWZkNy00MzE5LWEzNjktYjBlMzk1MWQ2NzQ5LTE3ODg4NjAxNTI2NjY.json"
-hash = "b5ae91d1dcadb316054114c8d857619f32ae3d0f26418a9e753c3c99ce6535c0"
-
-[[files]]
-file = "fancymenu_data/last_world.fmdata"
-hash = "a5467c559dcbdcc5c8ffd9d6a1d070bcf771f030ae70242443706e551d9e91cc"
-
-[[files]]
 file = "hexdoc.toml"
 hash = "3c8c2412ed2b8f6907937ba4d6beaf7a7f3c03fbad9fe6ff6df82f4ed9517929"
 
@@ -2583,10 +2447,6 @@ hash = "a54e337cd4879c410aa67a4bfb4d158268880dec49f11ee14ca61971c6a35107"
 [[files]]
 file = "mods/epicterrain-0.2.5.jar"
 hash = "c698ceae7eabe652d267d357cb2dfb40a8db7efddddbd75b53cbc3ff2f5e6e64"
-
-[[files]]
-file = "mods/fancymenu_forge_3.9.12_MC_1.20.1.jar"
-hash = "60aa6a94e0c021c989bbea978ea6a233ac2e23e364f15825a8beb7b5ab0b94cf"
 
 [[files]]
 file = "mods/fdlib-1.0.9-1.20.1.jar"
