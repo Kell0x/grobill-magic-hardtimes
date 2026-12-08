@@ -754,7 +754,7 @@ hash = "60dce74f12bb01810c83b2ee3a4dd8a5bc0215ac20aedbbdee154cca0fb797d0"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "97905a373675581ee62fec4366973002350fa24152ca93b36d6146b1aa55319f"
+hash = "5990f8dcefcb28c7bb88cbc40c1b207c831c4e2ba494fb578c52f6766eefafae"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -1122,7 +1122,7 @@ hash = "cbc1f19ad49273dde46d3f7c888005e780a2ccde34933a543454b773d34cec34"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "72d88d0044f180b95fbc7bb0eaedc4397de2aae4c51d87f9cd312338dea9ae4e"
+hash = "87f68dbb7b499e583d505f7577518a9a2d6ea4bcac634161bf422aad641cd707"
 
 [[files]]
 file = "config/openloader/advanced_options.json"
@@ -3370,7 +3370,7 @@ hash = "d053f0ad4894aa95e5ee85e44bc8d227c93e95bb2db8acd8b27a3d8b9c3818bf"
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10 + EuphoriaPatches_1.11.2.txt"
-hash = "e758ab9009f363e8a0ba89114dc1b548bc2790f4c98d412a34ea738e7559b02c"
+hash = "30d1d6afe52ef3306e53e5ab982f733f16b5775ba826026e91f5e26b57376e3d"
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10 + EuphoriaPatches_1.11.2/ComplementaryLicense.txt"
