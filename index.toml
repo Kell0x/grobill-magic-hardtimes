@@ -1953,6 +1953,50 @@ file = "easy_npc/cache/remote_skin/humanoid_slim/be2d7555-1c2e-3f08-a162-822c23a
 hash = "7360e4e3dfb0cf23a4bc986cc0e7cab8924e5674ace0f049345277928b075f24"
 
 [[files]]
+file = "fancymenu_data/browser_audio_settings.json"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "fancymenu_data/browser_video_settings.json"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "fancymenu_data/buddy/buddy_leveling_MjY3YjVkNWQtYTY3ZS00ZjY5LTlmZWYtNDYyOWFkYmUxN2Q1LTE3ODg4NTg4NDQ2NjI.json"
+hash = "62024457365dca072e82499d901a59d7802418a7abc8f143855a9834fad965f8"
+
+[[files]]
+file = "fancymenu_data/buddy/buddy_leveling_MmY3MTdjYjgtYzU3NC00NDVkLTgyNDEtNjhiZWY2NDkzZjZlLTE3ODg4NjIyOTY2NjM.json"
+hash = "c79892b2e4d4e3d88bf708dd43000ede9759728a1f612d58acc26b7d984f8b50"
+
+[[files]]
+file = "fancymenu_data/buddy/buddy_leveling_NjJkNjhjYTEtZmI0My00ODlmLWEyZDMtNmQ2ZjZlNWM2MjMwLTE3ODg4NjMwNTYxOTg.json"
+hash = "c79892b2e4d4e3d88bf708dd43000ede9759728a1f612d58acc26b7d984f8b50"
+
+[[files]]
+file = "fancymenu_data/buddy/buddy_leveling_ZWYzNGEyZjctZWZkNy00MzE5LWEzNjktYjBlMzk1MWQ2NzQ5LTE3ODg4NjAxNTI2NjY.json"
+hash = "c79892b2e4d4e3d88bf708dd43000ede9759728a1f612d58acc26b7d984f8b50"
+
+[[files]]
+file = "fancymenu_data/buddy/buddy_save_MjY3YjVkNWQtYTY3ZS00ZjY5LTlmZWYtNDYyOWFkYmUxN2Q1LTE3ODg4NTg4NDQ2NjI.json"
+hash = "1f83856b20d52e619ea648356d94dc97bf67d41315a6ea1226095a35e9248b81"
+
+[[files]]
+file = "fancymenu_data/buddy/buddy_save_MmY3MTdjYjgtYzU3NC00NDVkLTgyNDEtNjhiZWY2NDkzZjZlLTE3ODg4NjIyOTY2NjM.json"
+hash = "b5ae91d1dcadb316054114c8d857619f32ae3d0f26418a9e753c3c99ce6535c0"
+
+[[files]]
+file = "fancymenu_data/buddy/buddy_save_NjJkNjhjYTEtZmI0My00ODlmLWEyZDMtNmQ2ZjZlNWM2MjMwLTE3ODg4NjMwNTYxOTg.json"
+hash = "b5ae91d1dcadb316054114c8d857619f32ae3d0f26418a9e753c3c99ce6535c0"
+
+[[files]]
+file = "fancymenu_data/buddy/buddy_save_ZWYzNGEyZjctZWZkNy00MzE5LWEzNjktYjBlMzk1MWQ2NzQ5LTE3ODg4NjAxNTI2NjY.json"
+hash = "b5ae91d1dcadb316054114c8d857619f32ae3d0f26418a9e753c3c99ce6535c0"
+
+[[files]]
+file = "fancymenu_data/last_world.fmdata"
+hash = "a5467c559dcbdcc5c8ffd9d6a1d070bcf771f030ae70242443706e551d9e91cc"
+
+[[files]]
 file = "hexdoc.toml"
 hash = "3c8c2412ed2b8f6907937ba4d6beaf7a7f3c03fbad9fe6ff6df82f4ed9517929"
 
@@ -2471,6 +2515,10 @@ hash = "d781e40238a06c20342e8dca3b067528c8515fa930e9b134e3cc82401afeed04"
 [[files]]
 file = "mods/domum_ornamentum-1.20.1-1.0.304-snapshot-universal.jar"
 hash = "3a5e8495da3acb3b331393d5131cef03068ee5df2164828e9c22a472f071455f"
+
+[[files]]
+file = "mods/drippyloadingscreen_forge_3.1.5_MC_1.20.1.jar"
+hash = "3213b0a5ae3b487360bc2cafd036a11f35c4e1465122e18e218968c0771ddc42"
 
 [[files]]
 file = "mods/dummmmmmy-1.20-2.0.12-forge.jar"
