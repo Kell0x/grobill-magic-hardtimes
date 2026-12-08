@@ -754,7 +754,7 @@ hash = "60dce74f12bb01810c83b2ee3a4dd8a5bc0215ac20aedbbdee154cca0fb797d0"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "186b781dd46fee2e1f4f6f5eedee48b289c4ef404c485c3ef4d31ba65de89347"
+hash = "97905a373675581ee62fec4366973002350fa24152ca93b36d6146b1aa55319f"
 
 [[files]]
 file = "config/fancymenu/assets/back.png"
@@ -1214,7 +1214,7 @@ hash = "cbc1f19ad49273dde46d3f7c888005e780a2ccde34933a543454b773d34cec34"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "f05a6779481cfaa40739aa142403f28ccba23f65119a4fdf95fbb6ab22decd96"
+hash = "72d88d0044f180b95fbc7bb0eaedc4397de2aae4c51d87f9cd312338dea9ae4e"
 
 [[files]]
 file = "config/openloader/advanced_options.json"
@@ -1754,7 +1754,7 @@ hash = "82bdb3457b19d8d5509551e7c0b4621713fda3913ad035d847b0c8f8bfd03ec6"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
-hash = "8e60e903c0a5474fde3e2ffefb4889cb52bf008632dd60fe16b41217cd5e8434"
+hash = "281aa21b53bf88b2985a4686497c65efa81f70e483db7349d754aede102febeb"
 
 [[files]]
 file = "config/watut-client.toml"
@@ -2901,10 +2901,6 @@ file = "mods/via_romana-2.2.2+1.20.1-forge.jar"
 hash = "9fbc32da24deeaab90e03ce3145368786f9fe45897a1b5077f7b06f90f90f7fe"
 
 [[files]]
-file = "mods/voicechat-forge-1.20.1-2.6.23.jar"
-hash = "c9628f1770f22e4c56a0d2d51c1a4171249596410c0fec0e8997ae25760ca528"
-
-[[files]]
 file = "mods/watut-forge-1.20.1-1.2.3.jar"
 hash = "19a7291187e1074dac0ade56f95cdb84936e8563c55afdc0b86c90ea7cd80a9e"
 
@@ -3493,10 +3489,6 @@ file = "servermods/via_romana-2.2.2+1.20.1-forge.jar"
 hash = "9fbc32da24deeaab90e03ce3145368786f9fe45897a1b5077f7b06f90f90f7fe"
 
 [[files]]
-file = "servermods/voicechat-forge-1.20.1-2.6.23.jar"
-hash = "c9628f1770f22e4c56a0d2d51c1a4171249596410c0fec0e8997ae25760ca528"
-
-[[files]]
 file = "servermods/watut-forge-1.20.1-1.2.3.jar"
 hash = "19a7291187e1074dac0ade56f95cdb84936e8563c55afdc0b86c90ea7cd80a9e"
 
@@ -3518,7 +3510,7 @@ hash = "d053f0ad4894aa95e5ee85e44bc8d227c93e95bb2db8acd8b27a3d8b9c3818bf"
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10 + EuphoriaPatches_1.11.2.txt"
-hash = "ef1ddecc09f86dfd449533d452909e95d8ac3dd13fcc94199ec1a43c2a372920"
+hash = "e758ab9009f363e8a0ba89114dc1b548bc2790f4c98d412a34ea738e7559b02c"
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10 + EuphoriaPatches_1.11.2/ComplementaryLicense.txt"
